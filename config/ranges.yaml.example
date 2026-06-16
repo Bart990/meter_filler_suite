@@ -1,0 +1,8 @@
+data_sheet_name: Данные
+report_sheet_name: Отчет
+headers:
+  - Номер счетчика
+  - T1
+  - T2
+  - T3
+# Заполните source_workbooks по аналогии с JSON

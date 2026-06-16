@@ -1,0 +1,3 @@
+source_sheet_name: Данные
+report_sheet_name: Отчет заполнения
+# Заполните template_headers и tariff_labels по аналогии с JSON
